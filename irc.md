@@ -54,3 +54,8 @@ Suggested channels for beginners to join:
 #chat
 #irchelp
 ```
+
+# Weechat
+
+Use `weechat-curses` for a prettier interface.
+Scroll through channels with `alt+up/down`.
