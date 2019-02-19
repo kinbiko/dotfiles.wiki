@@ -58,4 +58,6 @@ Suggested channels for beginners to join:
 # Weechat
 
 Use `weechat-curses` for a prettier interface.
-Scroll through channels with `alt+up/down`.
+Scroll through channels with `alt+up/down`
+
+[Decent videos on how to use weechat](https://www.youtube.com/playlist?list=PLqv94xWU9zZ1W9lKdZeLnWRQu7r2-_SZJ).
