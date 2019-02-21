@@ -61,3 +61,8 @@ Use `weechat-curses` for a prettier interface.
 Scroll through channels with `alt+up/down`
 
 [Decent videos on how to use weechat](https://www.youtube.com/playlist?list=PLqv94xWU9zZ1W9lKdZeLnWRQu7r2-_SZJ).
+
+
+## Connecting to twitch chat
+
+Twitch chat is available as an irc server. [This guide is useful for setting things up](https://gist.github.com/noromanba/df3d975613713f60e6ae). 
